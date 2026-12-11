@@ -1,0 +1,6 @@
+{
+  "name": "Jantit Tunnel",
+  "description": "Real Xray-core VLESS WebSocket TLS VPN client with tun2socks packet tunneling and customizable SNI/Host",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
